@@ -1,0 +1,64 @@
+{
+  "hero": {
+    "title": "Your AI Health Coach",
+    "subtitle": "Transform your wellness journey with personalized AI-powered guidance that adapts to your unique needs."
+  },
+  "about": {
+    "title": "Maximizing Your Health Potential Together",
+    "subTitle": "Smart Nutrition Plannings",
+    "description": "Your AI-powered health companion transforms the way you approach wellness, making healthy living effortless and personalized."
+  },
+  "feedback": [
+    {
+      "id": 1,
+      "review": "I’ve tried countless health apps, but none come close to this. The AI truly understands my needs—it suggested daily routines and nutrition tips that actually fit my lifestyle. Within weeks, I felt more energized, slept better, and became more mindful. It’s like having a personal wellness coach in my pocket.",
+      "name": "Ava L",
+      "role": "Marketing Executive",
+      "position": "Empowered by AI Wellness Journeys",
+      "rating": 5
+    },
+    {
+      "id": 2,
+      "review": "Energized, slept better, and became more mindful. It’s like having a personal wellness coach in my pocket.",
+      "name": "Liam K",
+      "role": "Product Manager",
+      "position": "AI-driven Personalized Guidance",
+      "rating": 5
+    },
+    {
+      "id": 3,
+      "review": "Wellness coach in my pocket. Truly game-changing for daily routines and mental clarity.",
+      "name": "Sophia M",
+      "role": "Fitness Enthusiast",
+      "position": "Holistic AI Wellness Support",
+      "rating": 5
+    }
+  ],
+  "faq": [
+    {
+      "value": "shipping",
+      "trigger": "What features does the AI Health Assistant offer?",
+      "content": "Experience the future of personalized health and wellness before everyone else. Join our exclusive early access program and help shape the future of AI-powered health coaching."
+    },
+    {
+      "value": "returns",
+      "trigger": "Is the app customizable to my needs?",
+      "content": "Experience the future of personalized health and wellness before everyone else. Join our exclusive early access program and help shape the future of AI-powered health coaching."
+    },
+    {
+      "value": "support",
+      "trigger": "How accurate is the AI health tracking?",
+      "content": "Experience the future of personalized health and wellness before everyone else. Join our exclusive early access program and help shape the future of AI-powered health coaching."
+    },
+    {
+      "value": "special",
+      "trigger": "Do I need any special equipment?",
+      "content": "Experience the future of personalized health and wellness before everyone else. Join our exclusive early access program and help shape the future of AI-powered health coaching."
+    },
+    {
+      "value": "trial",
+      "trigger": "How does the free trial work?",
+      "content": "Reach us via email, live chat, or phone. We respond within 24 hours during business days."
+    }
+  ]
+}
