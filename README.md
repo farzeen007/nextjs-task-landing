@@ -12,5 +12,5 @@ cd nextjs-task-landing
 npm install
 npm run dev
 
-### Installation
-Open http://localhost:3000 in your browser.
+### Running the app
+- Open http://localhost:3000 in your browser.
